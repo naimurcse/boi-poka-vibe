@@ -1,7 +1,20 @@
+// import { useEffect, useState } from "react";
+import { useLoaderData } from "react-router";
+import Books from "../Books/Books";
+
 const Home = () => {
+  // const [allBooks, setAllBooks] = useState([]);
+  // useEffect(() => {
+  //   fetch("booksData.json")
+  //     .then((res) => res.json())
+  //     .then((data) => setAllBooks(data));
+  // }, []);
+
+  const allBooks = useLoaderData();
+  // console.log(allBooks);
   return (
     <div>
-      <h2>I'm Home</h2>
+      <Books allBooks={allBooks}></Books>
     </div>
   );
 };
